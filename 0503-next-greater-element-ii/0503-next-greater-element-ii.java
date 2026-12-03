@@ -5,15 +5,16 @@ class Solution {
         Arrays.fill(result,-1);
 
         Deque<Integer> stack=new ArrayDeque<>();
-        for(int i=0;i<n*2;i++){
+        for(int i=2*n-1;i>=0;i--){
             int currNum=nums[i%n];
 
-            while(!stack.isEmpty() && nums[stack.peek()]<currNum){
-                result[stack.pop()]=currNum;
+            while(!stack.isEmpty() && stack.peek()<=currNum){
+                stack.pop();
             }
             if(i<n){
-                stack.push(i);
+                result[i]=stack.isEmpty() ? -1 : stack.peek();
             }
+            stack.push(currNum);
         }
         return result;
     }
