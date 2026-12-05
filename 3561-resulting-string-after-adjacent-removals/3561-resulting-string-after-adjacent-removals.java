@@ -1,17 +1,17 @@
 class Solution {
     public String resultingString(String s) {
-        StringBuilder sb = new StringBuilder();
+        StringBuilder stack = new StringBuilder();
 
         for (char c : s.toCharArray()) {
-            int len = sb.length();
-            if (len > 0 && isConsecutive(sb.charAt(len - 1), c)) {
-                sb.deleteCharAt(len - 1);
+            int len = stack.length();
+            if (len > 0 && isConsecutive(stack.charAt(len - 1), c)) {
+                stack.deleteCharAt(len - 1);
             } else {
-                sb.append(c);
+                stack.append(c);
             }
         }
 
-        return sb.toString();
+        return stack.toString();
     }
 
     private boolean isConsecutive(char a, char b) {
