@@ -13,12 +13,14 @@
 | ------- | ------- |
 | [0503-next-greater-element-ii](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0739-daily-temperatures/) | Medium |
+| [0901-online-stock-span](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0901-online-stock-span/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0503-next-greater-element-ii](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0739-daily-temperatures/) | Medium |
+| [0901-online-stock-span](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0901-online-stock-span/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -37,4 +39,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0901-online-stock-span](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0901-online-stock-span/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0901-online-stock-span](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0901-online-stock-span/) | Medium |
 <!---LeetCode Topics End-->
