@@ -8,6 +8,7 @@
 | [0018-4sum](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0018-4sum/) | Medium |
 | [0503-next-greater-element-ii](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0739-daily-temperatures/) | Medium |
+| [2073-time-needed-to-buy-tickets](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -38,6 +39,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Design
 | Problem Name | Difficulty |
@@ -47,4 +49,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0901-online-stock-span](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0901-online-stock-span/) | Medium |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 <!---LeetCode Topics End-->
