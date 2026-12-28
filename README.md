@@ -7,12 +7,14 @@
 | [0015-3sum](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0018-4sum/) | Medium |
 | [0503-next-greater-element-ii](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0682-baseball-game](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0682-baseball-game/) | Easy |
 | [0739-daily-temperatures](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0503-next-greater-element-ii](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0682-baseball-game](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0682-baseball-game/) | Easy |
 | [0739-daily-temperatures](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [0901-online-stock-span](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0901-online-stock-span/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -39,6 +41,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0682-baseball-game](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0682-baseball-game/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Design
