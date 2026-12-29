@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0018-4sum/) | Medium |
+| [0084-largest-rectangle-in-histogram](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0503-next-greater-element-ii](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0682-baseball-game](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0682-baseball-game/) | Easy |
@@ -14,6 +15,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
@@ -24,6 +26,7 @@
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0503-next-greater-element-ii](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [0901-online-stock-span](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0901-online-stock-span/) | Medium |
@@ -85,4 +88,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+## Range Minimum/Maximum Query
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 <!---LeetCode Topics End-->
