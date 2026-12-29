@@ -59,4 +59,24 @@
 | ------- | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 <!---LeetCode Topics End-->
