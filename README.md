@@ -7,6 +7,7 @@
 | [0015-3sum](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0018-4sum/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0136-single-number](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0496-next-greater-element-i](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
@@ -70,6 +71,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0136-single-number](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/dharaniise24-ux/LeetCode-Solutions/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
